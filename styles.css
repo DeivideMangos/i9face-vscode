@@ -888,15 +888,17 @@ main, main > section, .site-header, .site-footer { width: 100%; max-width: 100%;
   color: #c9a45c;
 }
 
-/* IMAGENS DO POP-UP */
+/* IMAGEM DO POP-UP */
 .promo-images {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
 }
 
 .promo-images a {
   width: 100%;
+  max-width: 420px;
   height: 320px;
   display: flex;
   align-items: center;
@@ -909,7 +911,6 @@ main, main > section, .site-header, .site-footer { width: 100%; max-width: 100%;
 .promo-images img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
   object-position: center;
   display: block;
   transition: transform .35s ease;
@@ -944,11 +945,11 @@ main, main > section, .site-header, .site-footer { width: 100%; max-width: 100%;
   }
 
   .promo-images {
-    grid-template-columns: 1fr;
-    gap: 12px;
+    width: 100%;
   }
 
   .promo-images a {
+    width: 100%;
     height: 300px;
   }
 
